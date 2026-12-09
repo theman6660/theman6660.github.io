@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-09",
-  "sourceCommit": "db0276fc3683956341473cbbf9992f6b9257b5aa",
-  "deployedAt": "2026-12-08T23:15:34.189Z",
+  "date": "2026-12-10",
+  "sourceCommit": "98bb00d8fd03ee6840d3b9cc9269389321e4e97a",
+  "deployedAt": "2026-12-09T23:08:02.051Z",
   "sourceRepository": "theman6660/beifen",
   "pagesRepository": "theman6660/theman6660.github.io",
   "reports": {
-    "ai": "/2026/12/09/ai-daily-2026-12-09/",
-    "society": "/2026/12/09/society-daily-2026-12-09/"
+    "ai": "/2026/12/10/ai-daily-2026-12-10/",
+    "society": "/2026/12/10/society-daily-2026-12-10/"
   }
 }
